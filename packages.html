@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holiday Packages | Rolex Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 360 110" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 24h55v12H34v38H20z" fill="#121212"/>
+            <path d="M20 74h68v12H20z" fill="#121212"/>
+            <path d="M76 36h12v50H76z" fill="#121212"/>
+            <path d="M52 24h33L58 55l27 31H52l-18-22z" fill="#e31b23"/>
+            <text x="102" y="52" fill="#e31b23" font-size="46" font-weight="800" font-family="Manrope, Arial, sans-serif">ROLEX</text>
+            <text x="104" y="82" fill="#121212" font-size="27" font-weight="700" font-family="Manrope, Arial, sans-serif">TRAVEL &amp; TOURS</text>
+          </svg>
+        </span>
+      </a>
+      <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="visa-services.html">Visa Services</a>
+        <a href="hajj-umrah.html">Hajj & Umrah</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="admin.html">CMS</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="booking.html#bookingForm">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="section-tag">Packages Landing Page</p>
+          <h1>Holiday packages for every destination, budget, and travel style.</h1>
+          <p class="body-copy">Browse domestic and international tours with day-wise itineraries, pricing, highlights, and direct booking support.</p>
+          <a class="scroll-cue" href="#packageResults" aria-label="Scroll to package list">
+            <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+            <span class="scroll-text">Scroll to view packages</span>
+          </a>
+        </div>
+        <div class="section-visual large-visual">
+          <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1400&q=80" alt="Traveler overlooking a scenic holiday destination">
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal-on-scroll">
+      <div class="container">
+        <div class="filter-bar">
+          <label class="field">
+            <span>Search package</span>
+            <input id="searchInput" type="search" placeholder="Search by title, destination, or highlights">
+          </label>
+          <label class="field">
+            <span>Destination</span>
+            <select id="destinationFilter">
+              <option value="all">All destinations</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Category</span>
+            <select id="categoryFilter">
+              <option value="all">All categories</option>
+            </select>
+          </label>
+        </div>
+        <div id="packageResults" class="package-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <div class="footer-top">
+        <div>
+          <h2 class="footer-title">Stay Connected</h2>
+          <p class="footer-subtitle">Follow us on social media and stay updated with Rolex Travels.</p>
+        </div>
+        <div class="footer-socials">
+          <a class="social-link" href="#"><span class="social-icon">f</span><span>Facebook</span></a>
+          <a class="social-link" href="#"><span class="social-icon">ig</span><span>Instagram</span></a>
+        </div>
+      </div>
+      <div class="footer-main">
+        <div class="footer-col"><h3>Quick Links</h3><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="booking.html#bookingForm">Contact Us</a><a href="packages.html">Destination</a></div></div>
+        <div class="footer-col"><h3>Info</h3><div class="footer-links"><a href="packages.html">Tours</a><a href="visa-services.html">Visa</a><a href="hajj-umrah.html">Hajj-Umrah</a><a href="packages.html">International Packages</a><a href="about.html">Privacy Policy</a><a href="about.html">Terms and Conditions</a></div></div>
+        <div class="footer-col"><h3>Head Office</h3><p class="footer-place">Calicut</p><p class="footer-address">1st Floor, Crystal House, Opp. New Bus Stand, Mavoor Road, Calicut, India.</p></div>
+        <div class="footer-col"><h3>Contact Us</h3><div class="footer-contact"><a href="tel:+918137032183">+91 8137032183</a><a href="mailto:info@rolextravel.com">info@rolextravel.com</a></div></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

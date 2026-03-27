@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rolex Travels CMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 360 110" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 24h55v12H34v38H20z" fill="#121212"/>
+            <path d="M20 74h68v12H20z" fill="#121212"/>
+            <path d="M76 36h12v50H76z" fill="#121212"/>
+            <path d="M52 24h33L58 55l27 31H52l-18-22z" fill="#e31b23"/>
+            <text x="102" y="52" fill="#e31b23" font-size="46" font-weight="800" font-family="Manrope, Arial, sans-serif">ROLEX</text>
+            <text x="104" y="82" fill="#121212" font-size="27" font-weight="700" font-family="Manrope, Arial, sans-serif">TRAVEL &amp; TOURS</text>
+          </svg>
+        </span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-soft" href="index.html">View Website</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container admin-grid">
+      <section class="form-card admin-form">
+        <p class="section-tag">Backend / CMS</p>
+        <h1>Manage travel packages</h1>
+        <p class="body-copy">Add, edit, update pricing, and remove packages. Changes are saved in browser storage for this demo portal.</p>
+
+        <form id="packageForm">
+          <input type="hidden" name="id">
+          <label class="field">
+            <span>Package title</span>
+            <input type="text" name="title" placeholder="Example: Dubai Delight" required>
+          </label>
+          <label class="field">
+            <span>Destination</span>
+            <input type="text" name="destination" placeholder="Example: Dubai" required>
+          </label>
+          <label class="field">
+            <span>Category</span>
+            <select name="category" required>
+              <option value="">Select category</option>
+              <option>International</option>
+              <option>Domestic</option>
+              <option>Umrah</option>
+              <option>Hajj</option>
+              <option>Family</option>
+              <option>Luxury</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Duration</span>
+            <input type="text" name="duration" placeholder="5 Nights / 6 Days" required>
+          </label>
+          <label class="field">
+            <span>Price</span>
+            <input type="text" name="price" placeholder="From INR 48,000" required>
+          </label>
+          <label class="field">
+            <span>Image URL</span>
+            <input type="url" name="image" placeholder="https://images.unsplash.com/...">
+          </label>
+          <label class="field">
+            <span>Short summary</span>
+            <textarea name="summary" rows="3" placeholder="Short overview for the package card" required></textarea>
+          </label>
+          <label class="field">
+            <span>Highlights</span>
+            <input type="text" name="highlights" placeholder="Burj Khalifa, Desert Safari, Visa Support" required>
+          </label>
+          <label class="field">
+            <span>Day-wise itinerary</span>
+            <textarea name="itinerary" rows="5" placeholder="Day 1: Arrival and hotel check-in&#10;Day 2: City tour" required></textarea>
+          </label>
+          <div class="admin-actions">
+            <button class="btn btn-primary" type="submit">Save Package</button>
+            <button class="btn btn-outline" type="button" id="resetFormBtn">Clear Form</button>
+          </div>
+        </form>
+      </section>
+
+      <section>
+        <div class="section-heading slim">
+          <div>
+            <p class="section-tag">Saved Packages</p>
+            <h2>Current inventory</h2>
+          </div>
+        </div>
+        <div id="adminPackageList" class="admin-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <div class="footer-top">
+        <div>
+          <h2 class="footer-title">Stay Connected</h2>
+          <p class="footer-subtitle">Follow us on social media and stay updated with Rolex Travels.</p>
+        </div>
+        <div class="footer-socials">
+          <a class="social-link" href="#"><span class="social-icon">f</span><span>Facebook</span></a>
+          <a class="social-link" href="#"><span class="social-icon">ig</span><span>Instagram</span></a>
+        </div>
+      </div>
+      <div class="footer-main">
+        <div class="footer-col"><h3>Quick Links</h3><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="booking.html#bookingForm">Contact Us</a><a href="packages.html">Destination</a></div></div>
+        <div class="footer-col"><h3>Info</h3><div class="footer-links"><a href="packages.html">Tours</a><a href="visa-services.html">Visa</a><a href="hajj-umrah.html">Hajj-Umrah</a><a href="packages.html">International Packages</a><a href="about.html">Privacy Policy</a><a href="about.html">Terms and Conditions</a></div></div>
+        <div class="footer-col"><h3>Head Office</h3><p class="footer-place">Calicut</p><p class="footer-address">1st Floor, Crystal House, Opp. New Bus Stand, Mavoor Road, Calicut, India.</p></div>
+        <div class="footer-col"><h3>Contact Us</h3><div class="footer-contact"><a href="tel:+918137032183">+91 8137032183</a><a href="mailto:info@rolextravel.com">info@rolextravel.com</a></div></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

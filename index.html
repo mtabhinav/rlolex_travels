@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rolex Travels | Travel Portal</title>
+  <meta
+    name="description"
+    content="Rolex Travels offers holiday packages, visa services, Hajj and Umrah departures, and direct booking support for domestic and international travel."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#top" aria-label="Rolex Travels home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 360 110" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 24h55v12H34v38H20z" fill="#121212"/>
+            <path d="M20 74h68v12H20z" fill="#121212"/>
+            <path d="M76 36h12v50H76z" fill="#121212"/>
+            <path d="M52 24h33L58 55l27 31H52l-18-22z" fill="#e31b23"/>
+            <text x="102" y="52" fill="#e31b23" font-size="46" font-weight="800" font-family="Manrope, Arial, sans-serif">ROLEX</text>
+            <text x="104" y="82" fill="#121212" font-size="27" font-weight="700" font-family="Manrope, Arial, sans-serif">TRAVEL &amp; TOURS</text>
+          </svg>
+        </span>
+      </a>
+      <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="visa-services.html">Visa Services</a>
+        <a href="hajj-umrah.html">Hajj & Umrah</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="admin.html">CMS</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="booking.html#bookingForm">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container hero-shell">
+        <div class="hero-backdrop" data-hero-slider>
+          <img class="hero-slide is-active" src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1800&q=80" alt="Traveler sitting in a boat facing a scenic island destination">
+          <img class="hero-slide" src="https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1800&q=80" alt="Couple enjoying a scenic mountain destination">
+          <img class="hero-slide" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80" alt="Tropical island beach destination with turquoise water">
+          <div class="hero-slide-nav" aria-hidden="true">
+            <span class="hero-dot is-active"></span>
+            <span class="hero-dot"></span>
+            <span class="hero-dot"></span>
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-grid hero-grid-home">
+          <div class="hero-copy hero-copy-home">
+            <p class="eyebrow hero-eyebrow">Discover journeys worth remembering</p>
+            <h1>Explore your dream destination with trusted travel support.</h1>
+            <p class="hero-text hero-text-home">
+              Rolex Travels helps you plan holidays, visa assistance, Hajj and Umrah departures,
+              and fast booking help with one organized travel platform.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="packages.html">Explore Packages</a>
+              <a class="btn btn-outline btn-light" href="booking.html#bookingForm">Contact Us</a>
+            </div>
+            <a class="scroll-cue scroll-cue-light" href="#packages" aria-label="Scroll to packages section">
+              <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+              <span class="scroll-text">Scroll to explore</span>
+            </a>
+          </div>
+
+          <aside class="hero-panel hero-panel-home">
+            <div class="glass-card portal-card portal-card-home">
+              <div class="portal-card-head">
+                <p id="dashboardTitle">Why Choose Rolex Travels</p>
+                <span id="dashboardSubtitle">Carefully arranged travel support</span>
+              </div>
+              <div class="portal-status">
+                <article class="dashboard-item is-active">
+                  <strong id="dashboardItem1Title">Holiday Packages</strong>
+                  <span id="dashboardItem1Text">Domestic and international trips for families, groups, and couples.</span>
+                </article>
+                <article class="dashboard-item">
+                  <strong id="dashboardItem2Title">Visa Assistance</strong>
+                  <span id="dashboardItem2Text">Clear document help and simple guidance before you travel.</span>
+                </article>
+                <article class="dashboard-item">
+                  <strong id="dashboardItem3Title">Pilgrimage Planning</strong>
+                  <span id="dashboardItem3Text">Organized Hajj and Umrah departures with support at every step.</span>
+                </article>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust-strip reveal-on-scroll" data-dashboard-key="trust">
+      <div class="container trust-grid">
+        <div>
+          <p class="section-tag">Why travelers choose us</p>
+          <h2>Built to inspire trust before the journey begins.</h2>
+        </div>
+        <div class="trust-pills">
+          <span>Certified travel assistance</span>
+          <span>Transparent package pricing</span>
+          <span>Group departures available</span>
+          <span>Direct support on phone & WhatsApp</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal-on-scroll" id="packages" data-dashboard-key="packages">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag">Holiday Packages</p>
+            <h2>Search, compare, and shortlist the right itinerary.</h2>
+          </div>
+          <a class="text-link" href="admin.html">Manage packages in CMS</a>
+        </div>
+
+        <div class="filter-bar">
+          <label class="field">
+            <span>Search package</span>
+            <input id="searchInput" type="search" placeholder="Search by title, destination, or highlights">
+          </label>
+          <label class="field">
+            <span>Destination</span>
+            <select id="destinationFilter">
+              <option value="all">All destinations</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Category</span>
+            <select id="categoryFilter">
+              <option value="all">All categories</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="packageResults" class="package-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section page-links-section reveal-on-scroll" data-dashboard-key="pages">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag">Dedicated Pages</p>
+            <h2>Explore each travel service on its own dedicated page.</h2>
+          </div>
+        </div>
+        <div class="landing-grid">
+          <a class="landing-card" href="packages.html">
+            <span class="badge">Holiday Packages</span>
+            <h3>Packages Portal</h3>
+            <p>Search, filter, and compare domestic and international itineraries with day-wise plans.</p>
+          </a>
+          <a class="landing-card" href="visa-services.html">
+            <span class="badge">Visa Services</span>
+            <h3>Visa Desk</h3>
+            <p>Country-wise documentation, process guidance, and a direct inquiry form for travelers.</p>
+          </a>
+          <a class="landing-card" href="hajj-umrah.html">
+            <span class="badge">Pilgrimage</span>
+            <h3>Hajj & Umrah</h3>
+            <p>Hotel details, Haram distance, departure dates, and support for group pilgrimage travel.</p>
+          </a>
+          <a class="landing-card" href="booking.html">
+            <span class="badge">Booking Engine</span>
+            <h3>Booking Requests</h3>
+            <p>Let travelers submit requests and connect instantly through WhatsApp or direct call.</p>
+          </a>
+          <a class="landing-card" href="about.html">
+            <span class="badge">Company</span>
+            <h3>About Rolex Travels</h3>
+            <p>Share your story, service promise, customer-first process, and business trust signals.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section reveal-on-scroll" id="visa" data-dashboard-key="visa">
+      <div class="container two-column">
+        <div>
+          <p class="section-tag">Visa Services</p>
+          <h2>Country-wise visa support with clear documentation guidance.</h2>
+          <div class="section-visual">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80" alt="Passport, boarding pass, and travel planning materials">
+          </div>
+          <div class="info-cards">
+            <article class="info-card">
+              <h3>Tourist Visas</h3>
+              <p>Support for leisure travel, document checklists, embassy processing notes, and travel cover advice.</p>
+            </article>
+            <article class="info-card">
+              <h3>Business & Visit Visas</h3>
+              <p>Invitation letter requirements, financial proofs, appointment readiness, and travel planning coordination.</p>
+            </article>
+            <article class="info-card">
+              <h3>Documentation Desk</h3>
+              <p>Passport validity guidance, photograph specifications, proof of funds, hotel booking, and air-ticket support.</p>
+            </article>
+          </div>
+        </div>
+
+        <form class="form-card" id="visaInquiryForm">
+          <h3>Visa Inquiry Form</h3>
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label class="field">
+            <span>Destination country</span>
+            <input type="text" name="country" placeholder="Example: UAE, Saudi Arabia, UK" required>
+          </label>
+          <label class="field">
+            <span>Travel purpose</span>
+            <select name="purpose" required>
+              <option value="">Select purpose</option>
+              <option>Tourism</option>
+              <option>Business</option>
+              <option>Visit</option>
+              <option>Pilgrimage</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Contact number</span>
+            <input type="tel" name="phone" placeholder="+91">
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Tell us your preferred travel date and any visa questions"></textarea>
+          </label>
+          <button class="btn btn-primary btn-block" type="submit">Send Visa Inquiry</button>
+          <p class="form-note">This demo sends the inquiry to WhatsApp with your filled details.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section reveal-on-scroll" id="pilgrimage" data-dashboard-key="pilgrimage">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag">Hajj & Umrah</p>
+            <h2>Pilgrimage packages with hotel details, Haram distance, and departure groups.</h2>
+          </div>
+        </div>
+
+        <div class="pilgrimage-grid">
+          <article class="pilgrimage-card">
+            <div class="pilgrimage-media">
+              <img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=1200&q=80" alt="Pilgrims at the Kaaba during Umrah">
+            </div>
+            <span class="badge">Economy Umrah</span>
+            <h3>14 Days Group Departure</h3>
+            <p>Comfort-focused pilgrimage package with guided assistance and shared group support.</p>
+            <ul>
+              <li>Makkah hotel: 650 meters from Haram</li>
+              <li>Madinah hotel: 400 meters from Masjid an-Nabawi</li>
+              <li>Group departure: 10 April 2026</li>
+              <li>Visa processing and transport included</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="https://wa.me/918137032183?text=I%20want%20details%20for%20the%2014-day%20Umrah%20group%20departure." target="_blank" rel="noreferrer">Ask on WhatsApp</a>
+          </article>
+
+          <article class="pilgrimage-card featured">
+            <div class="pilgrimage-media">
+              <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1200&q=80" alt="Premium Umrah city view near the holy destination">
+            </div>
+            <span class="badge">Premium Umrah</span>
+            <h3>10 Nights Executive Stay</h3>
+            <p>Ideal for families and senior travelers seeking shorter walking distance and enhanced comfort.</p>
+            <ul>
+              <li>Makkah hotel: 180 meters from Haram</li>
+              <li>Madinah hotel: 120 meters from Masjid an-Nabawi</li>
+              <li>Group departure: 22 April 2026</li>
+              <li>Private transfers and ziyarah support</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="https://wa.me/918137032183?text=I%20want%20details%20for%20the%20premium%20Umrah%20package." target="_blank" rel="noreferrer">Reserve Your Seat</a>
+          </article>
+
+          <article class="pilgrimage-card">
+            <div class="pilgrimage-media">
+              <img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=1200&q=80" alt="Pilgrimage travelers receiving group coordination support">
+            </div>
+            <span class="badge">Hajj Support</span>
+            <h3>Guided Hajj Preparation</h3>
+            <p>Structured departure coordination, accommodation overview, and documentation help for pilgrims.</p>
+            <ul>
+              <li>Pre-departure orientation available</li>
+              <li>Hotel allocation updates shared in advance</li>
+              <li>Group tracking and pilgrim support channels</li>
+              <li>Dedicated assistance team</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#booking">Request Consultation</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section reveal-on-scroll" id="booking" data-dashboard-key="booking">
+      <div class="container two-column">
+        <div>
+          <p class="section-tag">Booking Engine</p>
+          <h2>Let travelers request bookings quickly, then move the conversation to your team.</h2>
+          <p class="body-copy">
+            This portal includes a booking request form plus fast-action buttons for WhatsApp and direct phone support,
+            so your visitors always have a clear next step.
+          </p>
+          <div class="cta-stack">
+            <a class="btn btn-primary" href="https://wa.me/918137032183?text=Hello%20Rolex%20Travels%2C%20I%20want%20help%20with%20a%20travel%20booking." target="_blank" rel="noreferrer">Start on WhatsApp</a>
+            <a class="btn btn-soft" href="tel:+918137032183">Call an advisor</a>
+          </div>
+        </div>
+
+        <form class="form-card" id="bookingForm">
+          <h3>Booking Request</h3>
+          <label class="field">
+            <span>Traveler name</span>
+            <input type="text" name="name" placeholder="Full name" required>
+          </label>
+          <label class="field">
+            <span>Package or destination</span>
+            <input type="text" name="package" placeholder="Example: Dubai Delight or Umrah package" required>
+          </label>
+          <label class="field">
+            <span>Travel date</span>
+            <input type="date" name="date">
+          </label>
+          <label class="field">
+            <span>Number of travelers</span>
+            <input type="number" name="travelers" min="1" value="2">
+          </label>
+          <label class="field">
+            <span>Phone / WhatsApp</span>
+            <input type="tel" name="phone" placeholder="+91">
+          </label>
+          <label class="field">
+            <span>Special request</span>
+            <textarea name="message" rows="4" placeholder="Preferred hotel, budget, visa support, departure city"></textarea>
+          </label>
+          <button class="btn btn-primary btn-block" type="submit">Submit Booking Request</button>
+          <p class="form-note">This demo turns your request into a ready-to-send WhatsApp message.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section reveal-on-scroll" id="testimonials" data-dashboard-key="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-tag">Testimonials & Trust Signals</p>
+            <h2>Show confidence, credibility, and real traveler feedback.</h2>
+          </div>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>"Our family Dubai holiday was perfectly coordinated. Flights, hotel, and visa support were all handled smoothly."</p>
+            <strong>Sameera P.</strong>
+            <span>Holiday package traveler</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"The Umrah arrangements were excellent and the hotel location near Haram made the trip very comfortable."</p>
+            <strong>Abdul Kareem M.</strong>
+            <span>Umrah group traveler</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"Their team explained the visa document process clearly and saved us a lot of back-and-forth."</p>
+            <strong>Rihana A.</strong>
+            <span>Visa assistance client</span>
+          </article>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card">
+            <strong>Trusted Travel Partner</strong>
+            <p>Display IATA, ministry registration, GST, or local certification details here.</p>
+          </div>
+          <div class="cert-card">
+            <strong>Secure Inquiry Workflow</strong>
+            <p>Clear contact channels, verified business identity, and personalized traveler guidance.</p>
+          </div>
+          <div class="cert-card">
+            <strong>Responsive Support Team</strong>
+            <p>Fast responses through phone and WhatsApp for bookings, pilgrimages, and visa follow-up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <div class="footer-top">
+        <div>
+          <h2 class="footer-title">Stay Connected</h2>
+          <p class="footer-subtitle">Follow us on social media and stay updated with Rolex Travels.</p>
+        </div>
+        <div class="footer-socials">
+          <a class="social-link" href="#"><span class="social-icon">f</span><span>Facebook</span></a>
+          <a class="social-link" href="#"><span class="social-icon">ig</span><span>Instagram</span></a>
+        </div>
+      </div>
+      <div class="footer-main">
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="booking.html#bookingForm">Contact Us</a>
+            <a href="packages.html">Destination</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Info</h3>
+          <div class="footer-links">
+            <a href="packages.html">Tours</a>
+            <a href="visa-services.html">Visa</a>
+            <a href="hajj-umrah.html">Hajj-Umrah</a>
+            <a href="packages.html">International Packages</a>
+            <a href="about.html">Privacy Policy</a>
+            <a href="about.html">Terms and Conditions</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Head Office</h3>
+          <p class="footer-place">Calicut</p>
+          <p class="footer-address">1st Floor, Crystal House, Opp. New Bus Stand, Mavoor Road, Calicut, India.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <div class="footer-contact">
+            <a href="tel:+918137032183">+91 8137032183</a>
+            <a href="mailto:info@rolextravel.com">info@rolextravel.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
